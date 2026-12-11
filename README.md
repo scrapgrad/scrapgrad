@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# scrapgrad.
+# scrapgrad
 
 ### Build more with less.
 
